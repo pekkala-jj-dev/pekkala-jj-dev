@@ -22,7 +22,11 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 ---
 
-### 🏆 Sertifikaatit ja osaamismerkit
+### Linkit
+- [LinkedIn](https://www.linkedin.com/in/jani-pekkala-35aa66298)
+- [YouTube](https://youtube.com/@janipekkala?si=HHFb3IGPfufnt2Yp)
+
+---
 
 <p align="left">
   <a href="https://openbadgepassport.com/app/badge/info/555572" target="_blank">
@@ -38,6 +42,4 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 ---
 
-### Linkit
-- [LinkedIn](https://www.linkedin.com/in/jani-pekkala-35aa66298)
-- [YouTube](https://youtube.com/@janipekkala?si=HHFb3IGPfufnt2Yp)
+
