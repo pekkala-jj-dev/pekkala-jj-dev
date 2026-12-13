@@ -33,3 +33,14 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 ### Linkit
 - [LinkedIn: ](https://www.linkedin.com/in/jani-pekkala-35aa66298)
 - Youtube
+
+### 🏆 Osaamismerkit (Credly & Open Badge Passport)
+
+<p align="left">
+  <a href="TÄHÄN_CREDLY_LINKKI" target="_blank">
+    <img src="TÄHÄN_CREDLY_KUVA.png" alt="Credly Badge" width="105" />
+  </a>
+  <a href="<iframe  frameborder="0"  scrolling="no" src="https://openbadgepassport.com/app/badge/info/555572/pic/embed" width="200" height="270"></iframe>" target="_blank">
+    <img src="TÄHÄN_OPENBADGE_KUVA.png" alt="Open Badge" width="105" />
+  </a>
+</p>
