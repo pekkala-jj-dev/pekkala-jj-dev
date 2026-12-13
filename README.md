@@ -6,7 +6,7 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 ---
 
-### 🛠️ Teknologiat ja työkalut
+### Teknologiat ja työkalut
 
 * **Kielet & kehykset:** Python, Django, C#, ASP.NET Core, React, JavaScript, C++
 * **Tietokannat, rajapinnat & data:** SQL Server, REST API, Power BI, Power Query
@@ -16,9 +16,9 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 ---
 
 ### Hands-on
-- 🎓 Syvennän osaamistani ICT-insinööriopinnoissa
-- 💻 Kehitän täyden pinon (FullStack) sovelluksia ja REST-rajapintoja.
-- 🔧 Innokas harrastuneisuus ICT alaa kohtaan laajasti , musiikin teko, ulkoilu - laskettelu.
+- Syvennän osaamistani ICT-insinööriopinnoissa
+- Kehitän täyden pinon (FullStack) sovelluksia ja REST-rajapintoja.
+- Innokas harrastuneisuus ICT alaa kohtaan laajasti , musiikin teko, ulkoilu - laskettelu.
 
 ---
 
