@@ -38,6 +38,6 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 <p align="left">
   <a href="https://openbadgepassport.com/app/badge/info/555572" target="_blank">
-    <img src="./openbadge-555572.png" alt="Open Badge" width="105" />
+    <img src="opPythin.png" alt="Open Badge" width="105" />
   </a>
 </p>
