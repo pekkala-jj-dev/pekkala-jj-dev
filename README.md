@@ -32,5 +32,4 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 
    [Linkedin](https://www.linkedin.com/in/jani-pekkala-35aa66298)
-- 💼 [**LinkedIn:**]((https://www.linkedin.com/in/jani-pekkala-35aa66298)
-
+- 💼 **[LinkedIn: ]((https://www.linkedin.com/in/jani-pekkala-35aa66298)**
