@@ -18,7 +18,7 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 ### Hands-on
 - 🎓 Syvennän osaamistani ICT-insinööriopinnoissa
 - 💻 Kehitän täyden pinon (FullStack) sovelluksia ja REST-rajapintoja.
-- 🔧 Vapaa-ajalla viilaan PC-raudan suorituskykyä, rakentelen verkkoja ja teen musiikkia.
+- 🔧 Innokas harrastuneisuus ICT alaa kohtaan laajasti , musiikin teko, ulkoilu - laskettelu.
 
 ---
 
