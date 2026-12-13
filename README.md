@@ -43,6 +43,6 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
   </a>
   
   <a href="https://www.credly.com/badges/9cab647a-4409-4dd1-a3d5-51a7b6972e26/public_url" target="_blank">
-    <img src="TÄHÄN_CREDLY_KUVA.png" alt="Credly Badge" width="105" />
+    <img src="CiscoCPPE1.png" alt="Credly Badge" width="105" />
   </a>
 </p>
