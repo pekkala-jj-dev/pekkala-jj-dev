@@ -25,11 +25,11 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 ---
 
-### 📈 Mitä työstän juuri nyt?
+### Hands-on
 - 🎓 Syvennän osaamistani ICT-insinööriopinnoissa
 - 💻 Kehitän täyden pinon (FullStack) sovelluksia ja REST-rajapintoja.
 - 🔧 Vapaa-ajalla viilaan PC-raudan suorituskykyä, rakentelen verkkoja ja teen musiikkia.
 
-
-   [Linkedin](https://www.linkedin.com/in/jani-pekkala-35aa66298)
-- 💼 **[LinkedIn: ]((https://www.linkedin.com/in/jani-pekkala-35aa66298)**
+### Linkit
+- 💼[LinkedIn: ]((https://www.linkedin.com/in/jani-pekkala-35aa66298)
+- Youtube
