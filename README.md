@@ -25,21 +25,11 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 
 ---
 
-### 🚀 Nostot projekteista
-
-* **[e-commerce_shop_1](https://github.com/pekkala-jj-dev/e-commerce_shop_1)** – C# ASP.NET Core Web API -taustajärjestelmä verkkokaupalle. Toteutettu Entity Framework Corella ja SQL Serverillä (tuote-, asiakas- ja kirjautumisrajapinnat).
-* **[thegatesite](https://github.com/pekkala-jj-dev/thegatesite)** – Reactilla ja React Bootstrapilla toteutettu peli- ja teknologia-aiheinen verkkoportaali, jossa hyödynnetään Markdown-pohjaista sisällönhallintaa.
-* *Lisää tähän halutessasi 1–2 muuta projektia tai kurssityötä lyhyellä kuvauksella.*
-
----
-
 ### 📈 Mitä työstän juuri nyt?
-- 🎓 Syvennän osaamistani ICT-insinööriopinnoissa (90 op suoritettu).
+- 🎓 Syvennän osaamistani ICT-insinööriopinnoissa
 - 💻 Kehitän täyden pinon (FullStack) sovelluksia ja REST-rajapintoja.
 - 🔧 Vapaa-ajalla viilaan PC-raudan suorituskykyä, rakentelen verkkoja ja teen musiikkia.
 
----
 
-### 📫 Ota yhteyttä
-- 💼 **LinkedIn:** [Lisää LinkedIn-linkkisi tähän](https://linkedin.com)
-- 📧 **Sähköposti:** [Lisää sähköpostisi tai poista tämä rivi]
+- 💼 **LinkedIn:** [Lisää LinkedIn-linkkisi tähän](www.linkedin.com/in/jani-pekkala-35aa66298
+
