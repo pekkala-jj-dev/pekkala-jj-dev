@@ -37,10 +37,7 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 ### 🏆 Osaamismerkit (Credly & Open Badge Passport)
 
 <p align="left">
-  <a href="TÄHÄN_CREDLY_LINKKI" target="_blank">
-    <img src="TÄHÄN_CREDLY_KUVA.png" alt="Credly Badge" width="105" />
-  </a>
-<a href="https://openbadgepassport.com/app/badge/info/555572" target="_blank">
+  <a href="https://openbadgepassport.com/app/badge/info/555572" target="_blank">
     <img src="./openbadge-555572.png" alt="Open Badge" width="105" />
   </a>
 </p>
