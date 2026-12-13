@@ -34,7 +34,7 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 - [LinkedIn: ](https://www.linkedin.com/in/jani-pekkala-35aa66298)
 - Youtube
 
-### 🏆 Osaamismerkit (Credly & Open Badge Passport)
+
 
 <p align="left">
   <a href="https://openbadgepassport.com/app/badge/info/555572" target="_blank">
