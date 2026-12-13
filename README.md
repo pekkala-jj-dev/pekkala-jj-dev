@@ -31,6 +31,6 @@ Tällä hetkellä rakennan web-sovelluksia ja rajapintoja sekä etsin uusia mahd
 - 🔧 Vapaa-ajalla viilaan PC-raudan suorituskykyä, rakentelen verkkoja ja teen musiikkia.
 
 
-  [Linkedin](www.linkedin.com/in/jani-pekkala-35aa66298)
-  
+   [Linkedin](https://www.linkedin.com/in/jani-pekkala-35aa66298)
+- 💼 [**LinkedIn:**]((https://www.linkedin.com/in/jani-pekkala-35aa66298)
 
